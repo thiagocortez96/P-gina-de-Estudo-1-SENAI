@@ -1,0 +1,237 @@
+/* Variáveis */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+:root{
+--varcorprinciapal:#006781;
+--varcorbg:#dadada;
+--varcortxt:#363636;
+--varcorani:#0286a7;
+}
+
+/* Corpo */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    min-height: 100vh;
+    box-sizing: border-box;
+    font-family: sans-serif; 
+    background-color:var(--varcorbg);
+}
+
+/* CABEÇALHO E RODAPÉ */
+header {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 1% 0 0;
+    background-color: var(--varcorprinciapal);
+    color: var(--varcorbg);
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.rodape{
+    color: var(--varcorbg);
+    display: flex;
+    justify-content:center;
+    padding: 1% 0 0;
+    width: 100%;
+    background-color:var(--varcorprinciapal);
+    font-size: 18px;
+    font-weight: 500;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.botaomenu{
+    display: flex;
+    gap: 20px;
+    align-items: center
+}
+
+.botaomenu a{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    text-decoration: none;
+    color:var(--varcorbg);
+    background-color:var(--varcorprinciapal);
+    padding: 10px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+    transition: 0.3s;
+    width: 100px;
+}
+
+/* Título em Destaque*/
+strong{
+    color:var(--varcorprinciapal);
+    font-size: 48px;
+}
+
+main {
+    display: flex;
+    flex: 1;
+    align-items: flex-start; 
+    justify-content: center;
+    padding: 80px;
+    gap: 60px; 
+}
+
+/*Conteúdo da Apresentação*/
+.apresentacao {
+    display: flex;
+    flex-direction: column;
+    width: 45%;
+    margin-top: 0;
+    color: var(--varcortxt);
+    font-size: 20px;
+    text-align: justify;
+    font-family: "Ubuntu" ;
+}
+
+/* TEXTO DA PÁGINA INICIAL */
+.txt{
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--varcortxt);
+    justify-content: center; 
+    font-size: 18px;
+    text-align: justify;
+    flex: 1;
+}
+
+.conteudo-escrito h1 {
+    margin-top: 0; 
+    font-size: 36px;
+    margin-bottom: 24px;
+}
+
+/* TEXTO DA PÁGINA PROJETOS */
+.txt2{
+    display: flex;
+    column-count: 3;
+    column-gap: 100px;
+    text-align: justify;
+}
+
+/* Imagem */
+.imagem {
+    width: 40%;
+    height: auto;
+    display: block;
+    max-width: 500px;         
+    border-radius: 8px;    
+}
+
+/* Botões */
+.links {
+    margin-top: 32px;
+    display: flex;
+    gap: 20px;
+}
+
+.links a img {
+    width: 20px;  
+    height: 20px;  
+    object-fit: contain;
+}
+
+.links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    text-decoration: none;
+    color:var(--varcorbg);
+    background-color:var(--varcorprinciapal);
+    padding: 10px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+    transition: 0.3s;
+    width: 150px;
+}
+
+.links a:hover {
+    background-color: var(--varcorani); 
+    color: var(--varcorbg);
+    cursor: pointer;
+    box-shadow: 0 0 10px var(--varcorani)
+}
+/* página 2 */
+/* TÍTULOS DOS PROJETOS*/
+
+.titproj{
+    color: var(--varcorprinciapal);
+    font-size: 30px;
+}
+
+/* DESCRIÇÃO PROJETOS*/
+.descricaoproj{
+    color: var(--varcortxt);
+    font-size: 18px;
+}
+
+/* RESPONSIVIDADE MOBILE */
+@media (max-width: 768px){
+    main{
+        flex-direction: column-reverse;
+        padding: 30px 20px;
+        align-items: center;
+        gap: 30px;
+    }
+.apresentacao{
+    width: 100%;
+    max-width: none;
+}
+.imagem{
+    order: 1;
+    width: 70%;
+}
+strong {
+    font-size: 32px;
+}
+.conteudo-escrito h1{
+    font-size: 28px;
+    text-align: cenetr;
+}
+.links{
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+.links a {
+    width: 100%;
+    max-width: 250px;
+}
+/*CABEÇALHO E MENU*/
+header {
+    padding: 15px 0;
+}
+.botaomenu{
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.botaomenu a{
+    width: 80px;
+    font-size: 14px;
+    padding: 8px 15px;
+}
+.txt2{
+    display: block;
+    column-count: 1;
+}
+@media (max-width: 480px) {
+    strong {
+        font-size: 26px;
+    }
+    
+    .rodape {
+        font-size: 14px;
+        padding: 15px 5px;
+    }
+}
+}
